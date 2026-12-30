@@ -110,7 +110,7 @@ Prices in EUR including VAT, checked between 28 and 30 December 2026 for deliver
 | [M3x5x4 brass heat-set inserts](https://pt.aliexpress.com/item/1005012967443127.html) | Case assembly | 8 | 3.20 | 0.00 | 3.20 | AliExpress | Options '50Pcs', 'M3x5x4'. AliExpress checkout 2026-12-30: $3.41, converted |
 | Discount, AliExpress | Discount |  | -0.25 | 0.00 | -0.25 | AliExpress | AliExpress checkout 2026-12-30: -$0.27, converted |
 | Import charges, AliExpress | Customs and handling |  | 0.00 | 39.82 | 39.82 | AliExpress | Estimate for all 7 items in one checkout, made with the previous 2.25in screen. AliExpress checkout 2026-12-30: $42.46, converted |
-| [Custom PCB](https://jlcpcb.com/) | Main board | 1 | 22.34 | 0.00 | 22.34 | JLCPCB | Checkout total seen 2026-12-29: 5 boards $2.00 + EuroPacket shipping $16.50 + duties and taxes $4.26 = $22.76, converted. Customs fees prepaid (DDP). Factory minimum is 5 boards |
+| [Custom PCB](https://jlcpcb.com/) | Main board | 1 | 21.34 | 0.00 | 21.34 | JLCPCB | Checkout total seen 2026-12-29: 5 boards $2.00 + EuroPacket shipping $16.50 + duties and taxes $4.26 = $22.76, converted. Customs fees prepaid (DDP). Factory minimum is 5 boards |
 | [2.54mm male pin header, 40 pins](https://www.ptrobotics.com/headers-e-sockets/338-barra-de-pinos-para-pcb-40-pinos-.html) | Display and NFC connectors | 1 | 0.18 | 0.00 | 0.18 | PTRobotics | Cut to length |
 | [4-wire female-female jumper cable, 30cm](https://www.ptrobotics.com/cabos-assemblados/6497-4pin-female-to-female-jumper-cable-30cm.html) | Display (2) and NFC (1) wiring | 3 | 3.69 | 0.00 | 3.69 | PTRobotics | EUR 1.23 each |
 | [M3x8 screws](https://www.ptrobotics.com/parafusos/7753-parafuso-m3-8mm-pozidriv.html) | Case assembly | 4 | 0.24 | 0.00 | 0.24 | PTRobotics | EUR 0.06 each |
@@ -118,6 +118,6 @@ Prices in EUR including VAT, checked between 28 and 30 December 2026 for deliver
 | [Resistor 4.7k, 1/4 W, 5%](https://www.ptrobotics.com/resistencias-5-250mw/670-resistencia-4k7-5-250mw.html) | Pull-ups for NFC SDA and SCL | 2 | 0.10 | 0.00 | 0.10 | PTRobotics | EUR 0.05 each |
 | [Shipping, PTRobotics](https://www.ptrobotics.com/content/6-Portes-de-envio-recolhas) | Shipping |  | 9.23 | 0.00 | 9.23 | PTRobotics | One shipment for all PTRobotics items. Azores by CTT: EUR 7.50 + VAT, seen at checkout |
 | [3D-printed case](https://printlegion.hackclub.com/) | Case | 1 |  |  |  | Printing Legion | Shipping cost to be confirmed; not in total |
-| **Total including shipping and customs** |  |  | **68.59** | **39.82** | **108.41** |  | **EUR incl. VAT for delivery to Portugal. AliExpress and JLCPCB converted from USD** |
+| **Total including shipping and customs** |  |  | **67.59** | **39.82** | **107.41** |  | **EUR incl. VAT for delivery to Portugal. AliExpress and JLCPCB converted from USD** |
 
 The 3D-printed case is not in the total because its shipping cost isn't confirmed.
