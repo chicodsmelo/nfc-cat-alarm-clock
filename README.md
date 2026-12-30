@@ -4,6 +4,12 @@ A cube-shaped alarm clock with cat ears that keeps ringing until you tap your ph
 
 ![Case design](images/journal/14-mouth-done.png)
 
+## Why I made it
+
+I wanted it because I keep snoozing my alarm. It asks me a maths question on my phone before it stops.
+
+The hardest part was making the 3D model and trying to understand how to connect the wires on KiCad because I'm new into this.
+
 ![Assembled PCB render](images/pcb-angle.png)
 
 ## Status
