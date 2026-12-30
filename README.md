@@ -41,6 +41,10 @@ A cube-shaped alarm clock with cat ears that keeps ringing until you tap your ph
 |---|---|
 | ![Top](images/pcb-top.png) | ![Bottom](images/pcb-bottom.png) |
 
+### Wiring diagram
+
+![Wiring diagram](images/wiring.png)
+
 ### Pin map
 
 | XIAO pin | Connected to |
@@ -57,6 +61,31 @@ A cube-shaped alarm clock with cat ears that keeps ringing until you tap your ph
 | D9 | Display SCK |
 | D10 | Display MOSI |
 | 3V3 | NFC VCC, display VCC, RES and BLK |
+
+## Repository layout
+
+| Folder | Contents |
+|---|---|
+| [hardware/kicad](hardware/kicad) | KiCad 10 schematic, PCB and project |
+| [hardware/gerbers](hardware/gerbers) | Gerber and drill files, also zipped as [nfc-alarm-gerbers.zip](hardware/nfc-alarm-gerbers.zip) |
+| [cad](cad) | Fusion source file and STEP models |
+| [firmware](firmware) | Arduino sketch and setup instructions |
+| [images](images) | Renders, schematic and journal pictures |
+
+## 3D model
+
+| File | Contents |
+|---|---|
+| [cubo-nfc.f3z](cad/cubo-nfc.f3z) | Fusion source file |
+| [cubo-nfc-assembly.step](cad/cubo-nfc-assembly.step) | Case with the electronics inside: PCB, XIAO, four switches, display and NFC module |
+| [cubo-nfc-case.step](cad/cubo-nfc-case.step) | Case only |
+| [pcb-with-components.step](cad/pcb-with-components.step) | PCB only, exported from KiCad |
+
+The fit of the parts inside the case is not checked yet. Credits for downloaded models are in [cad/THIRD-PARTY.md](cad/THIRD-PARTY.md).
+
+## Journal
+
+The design process, with pictures, is in [JOURNAL.md](JOURNAL.md).
 
 ## Bill of materials
 
@@ -86,28 +115,3 @@ Prices in EUR including VAT, checked between 28 and 30 December 2026 for deliver
 | **Total including shipping and customs** |  |  | **65.02** | **39.82** | **104.84** |  | **EUR incl. VAT for delivery to Portugal. AliExpress and JLCPCB converted from USD** |
 
 The 3D-printed case is not in the total because its shipping cost isn't confirmed.
-
-## Repository layout
-
-| Folder | Contents |
-|---|---|
-| [hardware/kicad](hardware/kicad) | KiCad 10 schematic, PCB and project |
-| [hardware/gerbers](hardware/gerbers) | Gerber and drill files, also zipped as [nfc-alarm-gerbers.zip](hardware/nfc-alarm-gerbers.zip) |
-| [cad](cad) | Fusion source file and STEP models |
-| [firmware](firmware) | Arduino sketch and setup instructions |
-| [images](images) | Renders, schematic and journal pictures |
-
-## 3D model
-
-| File | Contents |
-|---|---|
-| [cubo-nfc.f3z](cad/cubo-nfc.f3z) | Fusion source file |
-| [cubo-nfc-assembly.step](cad/cubo-nfc-assembly.step) | Case with the electronics inside: PCB, XIAO, four switches, display and NFC module |
-| [cubo-nfc-case.step](cad/cubo-nfc-case.step) | Case only |
-| [pcb-with-components.step](cad/pcb-with-components.step) | PCB only, exported from KiCad |
-
-The fit of the parts inside the case is not checked yet. Credits for downloaded models are in [cad/THIRD-PARTY.md](cad/THIRD-PARTY.md).
-
-## Journal
-
-The design process, with pictures, is in [JOURNAL.md](JOURNAL.md).
