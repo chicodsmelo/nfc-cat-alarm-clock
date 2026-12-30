@@ -33,6 +33,8 @@ A cube-shaped alarm clock with cat ears that keeps ringing until you tap your ph
 - Passive piezo buzzer
 - Custom two-layer PCB
 
+**Assembly note:** solder the display and NFC pin headers on the back of the PCB (the side facing into the cube, opposite the XIAO), using the same holes. On the front side, as the 3D model shows them, the pins hit the front wall of the case.
+
 ![Schematic](images/schematic.svg)
 
 | PCB top | PCB bottom |
