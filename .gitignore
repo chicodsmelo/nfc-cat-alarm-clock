@@ -1,0 +1,6 @@
+firmware/nfc_alarm/secrets.h
+*.kicad_prl
+*-backups/
+.history/
+~*.lck
+fp-info-cache

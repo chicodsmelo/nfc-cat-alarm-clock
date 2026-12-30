@@ -1,0 +1,19 @@
+﻿Item,Purpose,Qty needed,Price (EUR),Max EU import duty (EUR),Total (EUR),Vendor,Link,Notes
+Seeed Studio XIAO ESP32-C3,Main controller,1,6.46,3.00,9.46,AliExpress (Seeed official store),https://pt.aliexpress.com/item/1005006979844970.html,Select option '1pc'.
+"Shipping, Seeed Studio XIAO ESP32-C3",Shipping,,7.44,0.00,7.44,AliExpress (Seeed official store),https://pt.aliexpress.com/item/1005006979844970.html,"Seen as $7.58, converted"
+PN532 NFC module V3,NFC at the clock,1,4.93,3.00,7.93,AliExpress,https://pt.aliexpress.com/item/1005009007315353.html,Free shipping on orders over EUR 10
+"2.25in TFT 76x284 ST7789, 8-pin module",Display,1,2.61,3.00,5.61,AliExpress,https://pt.aliexpress.com/item/1005008080671921.html,Select option 'C'.
+"Shipping, 2.25in TFT 76x284 ST7789, 8-pin module",Shipping,,1.83,0.00,1.83,AliExpress,https://pt.aliexpress.com/item/1005008080671921.html,"Seen as $1.86, converted"
+"MX-style switches, 3-pin",Buttons,4,2.51,3.00,5.51,AliExpress,https://pt.aliexpress.com/item/1005007253171968.html,"Price is for a pack of 10 (seen as $2.56, converted), cheaper than 4 singles (about EUR 8.28). Free shipping on orders over EUR 10"
+DSA 1U blank keycaps,Button caps,4,3.32,3.00,6.32,AliExpress,https://pt.aliexpress.com/item/1005008827240220.html,Smallest pack is 10: option '10pcs Mix'. Free shipping on orders over EUR 10
+"PS1240 passive piezo buzzer, 3V",Alarm sound,1,2.83,3.00,5.83,AliExpress,https://pt.aliexpress.com/item/1005002666696107.html,Sold as a pack of 10. Free shipping on orders over EUR 10
+M3x5x4 brass heat-set inserts,Case assembly,8,3.54,3.00,6.54,AliExpress,https://pt.aliexpress.com/item/1005012967443127.html,"Smallest pack found is 50: options '50Pcs', 'M3x5x4'. Free shipping on orders over EUR 10"
+Custom PCB,Main board,1,22.34,0.00,22.34,JLCPCB,https://jlcpcb.com/,"Checkout total seen 2026-12-29: 5 boards $2.00 + EuroPacket shipping $16.50 + duties and taxes $4.26 = $22.76, converted. Customs fees prepaid (DDP). Factory minimum is 5 boards"
+"2.54mm male pin header, 40 pins",Display and NFC connectors,1,0.18,0.00,0.18,PTRobotics,https://www.ptrobotics.com/headers-e-sockets/338-barra-de-pinos-para-pcb-40-pinos-.html,Cut to length
+"4-wire female-female jumper cable, 30cm",Display (2) and NFC (1) wiring,3,3.69,0.00,3.69,PTRobotics,https://www.ptrobotics.com/cabos-assemblados/6497-4pin-female-to-female-jumper-cable-30cm.html,EUR 1.23 each
+M3x8 screws,Case assembly,4,0.24,0.00,0.24,PTRobotics,https://www.ptrobotics.com/parafusos/7753-parafuso-m3-8mm-pozidriv.html,EUR 0.06 each
+M3x16 screws,Case assembly,4,0.40,0.00,0.40,PTRobotics,https://www.ptrobotics.com/parafusos/10059-parafuso-m3-16mm-pozidriv.html,EUR 0.10 each
+"Resistor 4.7k, 1/4 W, 5%",Pull-ups for NFC SDA and SCL,2,0.10,0.00,0.10,PTRobotics,https://www.ptrobotics.com/resistencias-5-250mw/670-resistencia-4k7-5-250mw.html,EUR 0.05 each
+"Shipping, PTRobotics",Shipping,,5.66,0.00,5.66,PTRobotics,https://www.ptrobotics.com/content/6-Portes-de-envio-recolhas,One shipment for all PTRobotics items. From EUR 4.60 + VAT
+3D-printed case,Case,1,,,,Printing Legion,https://printlegion.hackclub.com/,Shipping cost to be confirmed; not in total
+Total including shipping,,,68.08,21.00,89.08,,,"Prices in EUR incl. VAT, seen 2026-12-28 for delivery to Portugal"
