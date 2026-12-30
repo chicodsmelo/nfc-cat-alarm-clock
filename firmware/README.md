@@ -22,4 +22,4 @@
 - The phone and the clock must be on the same Wi-Fi network.
 - The clock needs Wi-Fi at boot to get the time, and again to serve the quiz. If Wi-Fi drops while it rings, the only way to stop it is to unplug it.
 - The page is plain HTTP on the local network. Each ring gets a new random token.
-- The time zone is set to mainland Portugal.
+- The time zone is set to the Azores.

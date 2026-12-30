@@ -21,7 +21,7 @@ const int PIN_TOGGLE = D1;  // SW3 (SW4 on D0 is unused; D0 is a boot strapping 
 const int PIN_BUZZER = D7;
 const int TFT_CS_PIN = D8, TFT_DC_PIN = D6, TFT_SCK_PIN = D9, TFT_MOSI_PIN = D10;
 
-const char *TIMEZONE = "WET0WEST,M3.5.0/1,M10.5.0";  // Portugal
+const char *TIMEZONE = "<-01>1<+00>,M3.5.0/0,M10.5.0/1";  // Azores
 const unsigned long SNOOZE_MS = 5UL * 60 * 1000;
 
 Adafruit_ST7789 tft(TFT_CS_PIN, TFT_DC_PIN, -1);  // reset is tied to 3V3
