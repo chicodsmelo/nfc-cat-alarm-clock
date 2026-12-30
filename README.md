@@ -104,7 +104,7 @@ The 3D-printed case is not in the total because its shipping cost isn't confirme
 | [cubo-nfc-case.step](cad/cubo-nfc-case.step) | Case only |
 | [pcb-with-components.step](cad/pcb-with-components.step) | PCB only, exported from KiCad |
 
-The fit of the parts inside the case is not checked yet. The Fusion source file is from before the latest parts were added. Credits for downloaded models are in [cad/THIRD-PARTY.md](cad/THIRD-PARTY.md).
+The fit of the parts inside the case is not checked yet. Credits for downloaded models are in [cad/THIRD-PARTY.md](cad/THIRD-PARTY.md).
 
 ## Journal
 
