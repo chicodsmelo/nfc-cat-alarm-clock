@@ -249,3 +249,15 @@ I used Claude to update the BOM, and firmware for the new screen. Claude also gu
 ![](images/journal/18-case-closed.jpg)
 
 **Total time spent: 2h**
+
+## December 30, 2026: Checking my 3D model for interference
+
+I've finished the front of the cat case in Fusion today. It has the cat ears, the rounded cutouts for the four MX switches, the display slot and the holes for the screws and heat set inserts.
+
+One thing with the display and the NFC pin headers. They can't go on the front as I originally intended as the pins would hit the front wall of the case. They'll be soldered onto the back of the PCB, facing into the cube and away from the XIAO. Same holes, just the other side. I've added a note in the README to remind myself of this at a later date.
+
+I also ran the interference check in Fusion to make sure the parts aren't clashing inside the case. It found a few small overlaps. Most are the usual 0.78mm³ sort of thing between the mirrored parts and some boss extrudes. There's also one very small one at 0.014mm³ between a chamfer and a cut. Nothing major really, just a few to clean up prior to printing. The fit inside the case hasn't been fully checked yet.
+
+The rest is unchanged. PCB is designed, Gerbers are exported, firmware is written but never compiled or tested and nothing is printed or built at all.
+
+![Interference check](images/journal/19-interference-check.png)
