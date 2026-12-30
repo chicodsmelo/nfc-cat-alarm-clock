@@ -110,8 +110,8 @@ Prices in EUR including VAT, checked between 28 and 30 December 2026 for deliver
 | [M3x8 screws](https://www.ptrobotics.com/parafusos/7753-parafuso-m3-8mm-pozidriv.html) | Case assembly | 4 | 0.24 | 0.00 | 0.24 | PTRobotics | EUR 0.06 each |
 | [M3x16 screws](https://www.ptrobotics.com/parafusos/10059-parafuso-m3-16mm-pozidriv.html) | Case assembly | 4 | 0.40 | 0.00 | 0.40 | PTRobotics | EUR 0.10 each |
 | [Resistor 4.7k, 1/4 W, 5%](https://www.ptrobotics.com/resistencias-5-250mw/670-resistencia-4k7-5-250mw.html) | Pull-ups for NFC SDA and SCL | 2 | 0.10 | 0.00 | 0.10 | PTRobotics | EUR 0.05 each |
-| [Shipping, PTRobotics](https://www.ptrobotics.com/content/6-Portes-de-envio-recolhas) | Shipping |  | 5.66 | 0.00 | 5.66 | PTRobotics | One shipment for all PTRobotics items. From EUR 4.60 + VAT |
+| [Shipping, PTRobotics](https://www.ptrobotics.com/content/6-Portes-de-envio-recolhas) | Shipping |  | 9.23 | 0.00 | 9.23 | PTRobotics | One shipment for all PTRobotics items. Azores by CTT: EUR 7.50 + VAT, seen at checkout |
 | [3D-printed case](https://printlegion.hackclub.com/) | Case | 1 |  |  |  | Printing Legion | Shipping cost to be confirmed; not in total |
-| **Total including shipping and customs** |  |  | **65.02** | **39.82** | **104.84** |  | **EUR incl. VAT for delivery to Portugal. AliExpress and JLCPCB converted from USD** |
+| **Total including shipping and customs** |  |  | **68.59** | **39.82** | **108.41** |  | **EUR incl. VAT for delivery to Portugal. AliExpress and JLCPCB converted from USD** |
 
 The 3D-printed case is not in the total because its shipping cost isn't confirmed.
