@@ -58,19 +58,21 @@ A cube-shaped alarm clock with cat ears that keeps ringing until you tap your ph
 
 ## Bill of materials
 
-Prices in EUR including VAT, checked on 28 and 29 December 2026 for delivery to Portugal. The CSV version is in [BOM.csv](BOM.csv).
+Prices in EUR including VAT, checked between 28 and 30 December 2026 for delivery to Portugal. The CSV version is in [BOM.csv](BOM.csv).
 
-| Item | Purpose | Qty | Price | Max import duty | Total | Vendor | Notes |
+| Item | Purpose | Qty | Price | Import charges | Total | Vendor | Notes |
 |---|---|---|---|---|---|---|---|
-| [Seeed Studio XIAO ESP32-C3](https://pt.aliexpress.com/item/1005006979844970.html) | Main controller | 1 | 6.46 | 3.00 | 9.46 | AliExpress (Seeed official store) | Select option '1pc'. |
-| [Shipping, Seeed Studio XIAO ESP32-C3](https://pt.aliexpress.com/item/1005006979844970.html) | Shipping |  | 7.44 | 0.00 | 7.44 | AliExpress (Seeed official store) | Seen as $7.58, converted |
-| [PN532 NFC module V3](https://pt.aliexpress.com/item/1005009007315353.html) | NFC at the clock | 1 | 4.93 | 3.00 | 7.93 | AliExpress | Free shipping on orders over EUR 10 |
-| [2.25in TFT 76x284 ST7789, 8-pin module](https://pt.aliexpress.com/item/1005008080671921.html) | Display | 1 | 2.61 | 3.00 | 5.61 | AliExpress | Select option 'C'. |
-| [Shipping, 2.25in TFT 76x284 ST7789, 8-pin module](https://pt.aliexpress.com/item/1005008080671921.html) | Shipping |  | 1.83 | 0.00 | 1.83 | AliExpress | Seen as $1.86, converted |
-| [MX-style switches, 3-pin](https://pt.aliexpress.com/item/1005007253171968.html) | Buttons | 4 | 2.51 | 3.00 | 5.51 | AliExpress | Price is for a pack of 10 (seen as $2.56, converted), cheaper than 4 singles (about EUR 8.28). Free shipping on orders over EUR 10 |
-| [DSA 1U blank keycaps](https://pt.aliexpress.com/item/1005008827240220.html) | Button caps | 4 | 3.32 | 3.00 | 6.32 | AliExpress | Smallest pack is 10: option '10pcs Mix'. Free shipping on orders over EUR 10 |
-| [PS1240 passive piezo buzzer, 3V](https://pt.aliexpress.com/item/1005002666696107.html) | Alarm sound | 1 | 2.83 | 3.00 | 5.83 | AliExpress | Sold as a pack of 10. Free shipping on orders over EUR 10 |
-| [M3x5x4 brass heat-set inserts](https://pt.aliexpress.com/item/1005012967443127.html) | Case assembly | 8 | 3.54 | 3.00 | 6.54 | AliExpress | Smallest pack found is 50: options '50Pcs', 'M3x5x4'. Free shipping on orders over EUR 10 |
+| [Seeed Studio XIAO ESP32-C3](https://pt.aliexpress.com/item/1005006979844970.html) | Main controller | 1 | 5.84 | 0.00 | 5.84 | AliExpress (Seeed official store) | Option '1pc'. AliExpress checkout 2026-12-30: $6.23, converted |
+| [Shipping, Seeed Studio XIAO ESP32-C3](https://pt.aliexpress.com/item/1005006979844970.html) | Shipping |  | 6.72 | 0.00 | 6.72 | AliExpress (Seeed official store) | AliExpress checkout 2026-12-30: $7.16, converted |
+| [PN532 NFC module V3](https://pt.aliexpress.com/item/1005009007315353.html) | NFC at the clock | 1 | 4.46 | 0.00 | 4.46 | AliExpress | AliExpress checkout 2026-12-30: $4.75, converted |
+| [2.25in TFT 76x284 ST7789, 8-pin module](https://pt.aliexpress.com/item/1005008080671921.html) | Display | 1 | 2.36 | 0.00 | 2.36 | AliExpress | Option 'C'. AliExpress checkout 2026-12-30: $2.52, converted |
+| [Shipping, 2.25in TFT 76x284 ST7789, 8-pin module](https://pt.aliexpress.com/item/1005008080671921.html) | Shipping |  | 1.65 | 0.00 | 1.65 | AliExpress | AliExpress checkout 2026-12-30: $1.76, converted |
+| [MX-style switches, 3-pin](https://pt.aliexpress.com/item/1005007253171968.html) | Buttons | 4 | 2.12 | 0.00 | 2.12 | AliExpress | Pack of 10. AliExpress checkout 2026-12-30: $2.26, converted |
+| [DSA 1U blank keycaps](https://pt.aliexpress.com/item/1005008827240220.html) | Button caps | 4 | 2.98 | 0.00 | 2.98 | AliExpress | Option '10pcs Mix'. AliExpress checkout 2026-12-30: $3.18, converted |
+| [PS1240 passive piezo buzzer, 3V](https://pt.aliexpress.com/item/1005002666696107.html) | Alarm sound | 1 | 2.54 | 0.00 | 2.54 | AliExpress | Pack of 10. AliExpress checkout 2026-12-30: $2.71, converted |
+| [M3x5x4 brass heat-set inserts](https://pt.aliexpress.com/item/1005012967443127.html) | Case assembly | 8 | 3.20 | 0.00 | 3.20 | AliExpress | Options '50Pcs', 'M3x5x4'. AliExpress checkout 2026-12-30: $3.41, converted |
+| Discount, AliExpress | Discount |  | -0.25 | 0.00 | -0.25 | AliExpress | AliExpress checkout 2026-12-30: -$0.27, converted |
+| Import charges, AliExpress | Customs and handling |  | 0.00 | 39.82 | 39.82 | AliExpress | Estimate for all 7 items in one checkout. AliExpress checkout 2026-12-30: $42.46, converted |
 | [Custom PCB](https://jlcpcb.com/) | Main board | 1 | 22.34 | 0.00 | 22.34 | JLCPCB | Checkout total seen 2026-12-29: 5 boards $2.00 + EuroPacket shipping $16.50 + duties and taxes $4.26 = $22.76, converted. Customs fees prepaid (DDP). Factory minimum is 5 boards |
 | [2.54mm male pin header, 40 pins](https://www.ptrobotics.com/headers-e-sockets/338-barra-de-pinos-para-pcb-40-pinos-.html) | Display and NFC connectors | 1 | 0.18 | 0.00 | 0.18 | PTRobotics | Cut to length |
 | [4-wire female-female jumper cable, 30cm](https://www.ptrobotics.com/cabos-assemblados/6497-4pin-female-to-female-jumper-cable-30cm.html) | Display (2) and NFC (1) wiring | 3 | 3.69 | 0.00 | 3.69 | PTRobotics | EUR 1.23 each |
@@ -79,7 +81,7 @@ Prices in EUR including VAT, checked on 28 and 29 December 2026 for delivery to 
 | [Resistor 4.7k, 1/4 W, 5%](https://www.ptrobotics.com/resistencias-5-250mw/670-resistencia-4k7-5-250mw.html) | Pull-ups for NFC SDA and SCL | 2 | 0.10 | 0.00 | 0.10 | PTRobotics | EUR 0.05 each |
 | [Shipping, PTRobotics](https://www.ptrobotics.com/content/6-Portes-de-envio-recolhas) | Shipping |  | 5.66 | 0.00 | 5.66 | PTRobotics | One shipment for all PTRobotics items. From EUR 4.60 + VAT |
 | [3D-printed case](https://printlegion.hackclub.com/) | Case | 1 |  |  |  | Printing Legion | Shipping cost to be confirmed; not in total |
-| **Total including shipping** |  |  | **68.08** | **21.00** | **89.08** |  | **Prices in EUR incl. VAT, seen 2026-12-28 for delivery to Portugal** |
+| **Total including shipping and customs** |  |  | **64.23** | **39.82** | **104.05** |  | **EUR incl. VAT for delivery to Portugal. AliExpress and JLCPCB converted from USD** |
 
 The 3D-printed case is not in the total because its shipping cost isn't confirmed.
 
