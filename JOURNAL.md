@@ -85,6 +85,6 @@ The board passes ERC with no errors and DRC with no unconnected nets (22 silkscr
 ![PCB render](images/pcb-angle.png)
 
 ### Next
-- Export the full assembly from Fusion (STEP and source file)
+- Add the XIAO, switches, display and NFC module to the 3D assembly
 - Add a mount for the NFC module and close the open face
 - Order the parts, build it and test the firmware

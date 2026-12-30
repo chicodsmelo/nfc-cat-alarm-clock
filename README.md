@@ -12,7 +12,7 @@ A cube-shaped alarm clock with cat ears that keeps ringing until you tap your ph
 |---|---|
 | Schematic and PCB | Designed. ERC: 0 errors. DRC: 0 unconnected, 22 silkscreen warnings |
 | Gerbers | Exported from the current board |
-| Case | In progress in Fusion |
+| Case | Modelled in Fusion, not printed yet |
 | Firmware | Written, **never compiled or tested** |
 | Physical build | Not built yet |
 
@@ -91,13 +91,20 @@ The 3D-printed case is not in the total because its shipping cost isn't confirme
 |---|---|
 | [hardware/kicad](hardware/kicad) | KiCad 10 schematic, PCB and project |
 | [hardware/gerbers](hardware/gerbers) | Gerber and drill files, also zipped as [nfc-alarm-gerbers.zip](hardware/nfc-alarm-gerbers.zip) |
-| [cad](cad) | STEP model of the PCB and components |
+| [cad](cad) | Fusion source file and STEP models |
 | [firmware](firmware) | Arduino sketch and setup instructions |
 | [images](images) | Renders, schematic and journal pictures |
 
 ## 3D model
 
-[cad/pcb-with-components.step](cad/pcb-with-components.step) holds the board with the resistors, pin headers and buzzer. It does not yet include the XIAO, the switches, the display, the NFC module or the case. The full assembly STEP and the Fusion source file are still to be added.
+| File | Contents |
+|---|---|
+| [cubo-nfc.f3z](cad/cubo-nfc.f3z) | Fusion source file |
+| [cubo-nfc-assembly.step](cad/cubo-nfc-assembly.step) | Case with the PCB inside (resistors, pin headers and buzzer) |
+| [cubo-nfc-case.step](cad/cubo-nfc-case.step) | Case only |
+| [pcb-with-components.step](cad/pcb-with-components.step) | PCB only, exported from KiCad |
+
+The assembly does not yet include the XIAO, the switches, the display or the NFC module.
 
 ## Journal
 
