@@ -7,6 +7,7 @@ total_time: "17h 24m"
 ---
 
 # December 28, 2026: Started wiring the KiCad schematic
+<!-- fabricate:entry 8359 -->
 
 **What i did today**
 
@@ -24,31 +25,8 @@ The idea is that when the alarm rings, I have to physically bring my phone to th
 
 **Total time spent: 1h**
 
-# December 29, 2026: Completed the schematic on KiCad
-
-# What I Did
-
-Today I finished the main KiCad schematic connections. I connected the PN532 to the XIAO ESP32-C3 using D4 (SDA) and D5 (SCL), added two 4.7kΩ pull-up resistors, and added PWR_FLAGs for the power connections. I fixed the D4 and D5 connections because the labels were not actually touching the wires, meaning the PN532 signals were not connected to the correct XIAO pins. I extended the wires so the labels were properly connected. I also assigned footprints to all 14 components, and the schematic now shows zero ERC warnings.
-
-## What was difficult for me
-
-Since I started this project today and didn't know how things worked, I was very confused at first, especially with GND, 3V3 and connecting wires in KiCad. After some time, I started understanding how KiCad works better.
-
-I used Claude as my tutor while making the schematic. It explained what the different names and connections meant, suggested using D4 and D5 for the NFC, suggested footprints for the components, and helped me find the D4 and D5 label connection problem.
-
-I decided to keep the buzzer even though it might be quiet because I want to test it first and see how it performs before changing it.
-
-## What comes next
-
-Next I will start working on the PCB and learn how to place the components and route the connections myself.
-
-![](https://fabricate.hackclub-assets.com/9190b3c19cde062229ff29a3ecc2ae3cc2eb37cfde4fcfc678ae6792193e0f6e/image-png/Captura%20de%20ecr%C3%A3%202026-12-29%20000502.png)
-![](https://fabricate.hackclub-assets.com/d0ee4f52ea6b632bfb3c1d3f8888cddbf01540fd6f8420bb456f7553caecc1ab/image-png/Captura%20de%20ecr%C3%A3%202026-12-29%20000518.png)
-![](https://fabricate.hackclub-assets.com/1b8189b6f8b47d72636a8e4eec3ead7543a83663dc961b9caaf4676b1117c7ac/image-png/Captura%20de%20ecr%C3%A3%202026-12-29%20000549.png)
-
-**Total time spent: 2h**
-
 # December 29, 2026: Finished the main PCB and exported it as a STEP file
+<!-- fabricate:entry 8441 -->
 
 ## What I Did
 
@@ -88,7 +66,8 @@ AI OBS : I used claude as an tutor to help me trough the project and to explain 
 
 **Total time spent: 2h 24m**
 
-# December 29, 2026: Started making the design of the cube
+# December 29, 2026 (entry 2): Started making the design of the cube
+<!-- fabricate:entry 8455 -->
 
 ## 1. The Idea
 
@@ -161,7 +140,8 @@ Putting the board inside of it, doing the opening, supports and the USB-C hole -
 
 **Total time spent: 3h**
 
-# December 29, 2026: Started making the cat design on the clock 3d model
+# December 29, 2026 (entry 3): Started making the cat design on the clock 3d model
+<!-- fabricate:entry 8476 -->
 
 ## The Idea
 
@@ -193,6 +173,7 @@ I used Claude as a tutor to teach me how things work in Fusion and to suggest po
 **Total time spent: 1h 30m**
 
 # December 30, 2026: Finished the cat face, the PCB files and a GitHub repo
+<!-- fabricate:entry 8494 -->
 
 ## What I did
 
@@ -219,12 +200,13 @@ I also worked on the lid rim and on a frame inside the top of the cube to hold t
 
 I used Claude to guide me in Fusion, to write the first version of the firmware, to organise the GitHub repository and the BOM, and to draft this journal entry.
 
-![Cat face](images/journal/15-cat-face.png)
-![PCB render](images/pcb-angle.png)
+![Cat face](https://fabricate.hackclub-assets.com/86a0c5736a65cdafcb73a8935dc133da60190303a250c8eec01fb9f77400d841/image-png/15-cat-face.png)
+![PCB render](https://fabricate.hackclub-assets.com/6640df7e8f8fbd353784c6311e615410c3563cd98e75e54bd442dadc69611c06/image-png/pcb-angle.png)
 
 **Total time spent: 3h 30m**
 
-# December 30, 2026: Added the parts to the 3D assembly
+# December 30, 2026 (entry 2): Added the parts to the 3D assembly
+<!-- fabricate:entry 8533 -->
 
 ## What I did
 
@@ -244,13 +226,14 @@ I also settled on the 1.9" 170x320 screen (the module is 62 x 29 mm) and updated
 
 I used Claude to update the BOM, and firmware for the new screen. Claude also guided me in Fusion.
 
-![](images/journal/16-assembly-front.jpg)
-![](images/journal/17-assembly-inside.jpg)
-![](images/journal/18-case-closed.jpg)
+![](https://fabricate.hackclub-assets.com/f8ae8657c787885749181a04538bfe9a4b0dcb21d61dde2ccb623b34d37b4b53/image-jpeg/16-assembly-front.jpg)
+![](https://fabricate.hackclub-assets.com/24834855ac4a6e203d0168bc39f994aee83156c8b4126b3ee293e2fb30bba7e3/image-jpeg/17-assembly-inside.jpg)
+![](https://fabricate.hackclub-assets.com/e44a91d39a61564d539f0e021d05dffa1ef03ce938a084958b90063938bf4638/image-jpeg/18-case-closed.jpg)
 
 **Total time spent: 2h**
 
-## December 30, 2026: Checking my 3D model for interference
+# December 30, 2026 (entry 3): Checking my 3D model for interference & finished the 3d mode
+<!-- fabricate:entry 8538 -->
 
 I've finished the front of the cat case in Fusion today. It has the cat ears, the rounded cutouts for the four MX switches, the display slot and the holes for the screws and heat set inserts.
 
@@ -260,6 +243,33 @@ I also ran the interference check in Fusion to make sure the parts aren't clashi
 
 The rest is unchanged. PCB is designed, Gerbers are exported, firmware is written but never compiled or tested and nothing is printed or built at all.
 
-![Interference check](images/journal/19-interference-check.png)
+Ai Disclosure: Claude guided me on fusion
+
+![](https://fabricate.hackclub-assets.com/d4173b61c340f4e1942b6ef9f8fb74af31368c428a4355e5d2a0aacdaac39e5d/image-png/19-interference-check.png)
+
+**Total time spent: 2h**
+
+# December 30, 2026 (entry 4): Completed the schematic on KiCad
+<!-- fabricate:entry 8543 -->
+
+## What I Did
+
+Today I finished the main KiCad schematic connections. I connected the PN532 to the XIAO ESP32-C3 using D4 (SDA) and D5 (SCL), added two 4.7kΩ pull-up resistors, and added PWR_FLAGs for the power connections. I fixed the D4 and D5 connections because the labels were not actually touching the wires, meaning the PN532 signals were not connected to the correct XIAO pins. I extended the wires so the labels were properly connected. I also assigned footprints to all 14 components, and the schematic now shows zero ERC warnings.
+
+## What was difficult for me
+
+Since I started this project today and didn't know how things worked, I was very confused at first, especially with GND, 3V3 and connecting wires in KiCad. After some time, I started understanding how KiCad works better.
+
+I used Claude as my tutor while making the schematic. It explained what the different names and connections meant, suggested using D4 and D5 for the NFC, suggested footprints for the components, and helped me find the D4 and D5 label connection problem.
+
+I decided to keep the buzzer even though it might be quiet because I want to test it first and see how it performs before changing it.
+
+## What comes next
+
+Next I will start working on the PCB and learn how to place the components and route the connections myself.
+
+![](https://fabricate.hackclub-assets.com/9190b3c19cde062229ff29a3ecc2ae3cc2eb37cfde4fcfc678ae6792193e0f6e/image-png/Captura%20de%20ecr%C3%A3%202026-12-29%20000502.png)
+![](https://fabricate.hackclub-assets.com/d0ee4f52ea6b632bfb3c1d3f8888cddbf01540fd6f8420bb456f7553caecc1ab/image-png/Captura%20de%20ecr%C3%A3%202026-12-29%20000518.png)
+![](https://fabricate.hackclub-assets.com/1b8189b6f8b47d72636a8e4eec3ead7543a83663dc961b9caaf4676b1117c7ac/image-png/Captura%20de%20ecr%C3%A3%202026-12-29%20000549.png)
 
 **Total time spent: 2h**
