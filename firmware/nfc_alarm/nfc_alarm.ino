@@ -146,11 +146,11 @@ void draw() {
   shown = now;
   tft.fillScreen(ST77XX_BLACK);
   tft.setTextColor(ST77XX_WHITE);
-  tft.setTextSize(5);
-  tft.setCursor(67, 6);
+  tft.setTextSize(9);
+  tft.setCursor(25, 30);
   tft.print(clock);
   tft.setTextSize(state == RINGING && !nfcOk ? 1 : 2);
-  tft.setCursor(8, 56);
+  tft.setCursor(8, 130);
   tft.print(info);
 }
 
@@ -162,7 +162,7 @@ void setup() {
   pinMode(PIN_BUZZER, OUTPUT);
 
   SPI.begin(TFT_SCK_PIN, -1, TFT_MOSI_PIN, TFT_CS_PIN);
-  tft.init(76, 284);
+  tft.init(170, 320);
   tft.setRotation(1);
 
   prefs.begin("alarm");

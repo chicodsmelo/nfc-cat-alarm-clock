@@ -28,7 +28,7 @@ A cube-shaped alarm clock with cat ears that keeps ringing until you tap your ph
 
 - Seeed Studio XIAO ESP32-C3
 - PN532 NFC module (I2C)
-- 2.25" 76x284 ST7789 display
+- 1.9" 170x320 ST7789 display (62 x 29 mm module)
 - 4 MX-style switches
 - Passive piezo buzzer
 - Custom two-layer PCB
@@ -65,14 +65,14 @@ Prices in EUR including VAT, checked between 28 and 30 December 2026 for deliver
 | [Seeed Studio XIAO ESP32-C3](https://pt.aliexpress.com/item/1005006979844970.html) | Main controller | 1 | 5.84 | 0.00 | 5.84 | AliExpress (Seeed official store) | Option '1pc'. AliExpress checkout 2026-12-30: $6.23, converted |
 | [Shipping, Seeed Studio XIAO ESP32-C3](https://pt.aliexpress.com/item/1005006979844970.html) | Shipping |  | 6.72 | 0.00 | 6.72 | AliExpress (Seeed official store) | AliExpress checkout 2026-12-30: $7.16, converted |
 | [PN532 NFC module V3](https://pt.aliexpress.com/item/1005009007315353.html) | NFC at the clock | 1 | 4.46 | 0.00 | 4.46 | AliExpress | AliExpress checkout 2026-12-30: $4.75, converted |
-| [2.25in TFT 76x284 ST7789, 8-pin module](https://pt.aliexpress.com/item/1005008080671921.html) | Display | 1 | 2.36 | 0.00 | 2.36 | AliExpress | Option 'C'. AliExpress checkout 2026-12-30: $2.52, converted |
-| [Shipping, 2.25in TFT 76x284 ST7789, 8-pin module](https://pt.aliexpress.com/item/1005008080671921.html) | Shipping |  | 1.65 | 0.00 | 1.65 | AliExpress | AliExpress checkout 2026-12-30: $1.76, converted |
+| [1.9in TFT 170x320 ST7789, 8-pin module](https://pt.aliexpress.com/item/1005007739160563.html) | Display | 1 | 3.42 | 0.00 | 3.42 | AliExpress | Option '1PCS', 62 x 29 mm board. AliExpress product page 2026-12-30: $3.65, converted |
+| [Shipping, 1.9in TFT 170x320 ST7789, 8-pin module](https://pt.aliexpress.com/item/1005007739160563.html) | Shipping |  | 1.38 | 0.00 | 1.38 | AliExpress | AliExpress product page 2026-12-30: $1.47, converted |
 | [MX-style switches, 3-pin](https://pt.aliexpress.com/item/1005007253171968.html) | Buttons | 4 | 2.12 | 0.00 | 2.12 | AliExpress | Pack of 10. AliExpress checkout 2026-12-30: $2.26, converted |
 | [DSA 1U blank keycaps](https://pt.aliexpress.com/item/1005008827240220.html) | Button caps | 4 | 2.98 | 0.00 | 2.98 | AliExpress | Option '10pcs Mix'. AliExpress checkout 2026-12-30: $3.18, converted |
 | [PS1240 passive piezo buzzer, 3V](https://pt.aliexpress.com/item/1005002666696107.html) | Alarm sound | 1 | 2.54 | 0.00 | 2.54 | AliExpress | Pack of 10. AliExpress checkout 2026-12-30: $2.71, converted |
 | [M3x5x4 brass heat-set inserts](https://pt.aliexpress.com/item/1005012967443127.html) | Case assembly | 8 | 3.20 | 0.00 | 3.20 | AliExpress | Options '50Pcs', 'M3x5x4'. AliExpress checkout 2026-12-30: $3.41, converted |
 | Discount, AliExpress | Discount |  | -0.25 | 0.00 | -0.25 | AliExpress | AliExpress checkout 2026-12-30: -$0.27, converted |
-| Import charges, AliExpress | Customs and handling |  | 0.00 | 39.82 | 39.82 | AliExpress | Estimate for all 7 items in one checkout. AliExpress checkout 2026-12-30: $42.46, converted |
+| Import charges, AliExpress | Customs and handling |  | 0.00 | 39.82 | 39.82 | AliExpress | Estimate for all 7 items in one checkout, made with the previous 2.25in screen. AliExpress checkout 2026-12-30: $42.46, converted |
 | [Custom PCB](https://jlcpcb.com/) | Main board | 1 | 22.34 | 0.00 | 22.34 | JLCPCB | Checkout total seen 2026-12-29: 5 boards $2.00 + EuroPacket shipping $16.50 + duties and taxes $4.26 = $22.76, converted. Customs fees prepaid (DDP). Factory minimum is 5 boards |
 | [2.54mm male pin header, 40 pins](https://www.ptrobotics.com/headers-e-sockets/338-barra-de-pinos-para-pcb-40-pinos-.html) | Display and NFC connectors | 1 | 0.18 | 0.00 | 0.18 | PTRobotics | Cut to length |
 | [4-wire female-female jumper cable, 30cm](https://www.ptrobotics.com/cabos-assemblados/6497-4pin-female-to-female-jumper-cable-30cm.html) | Display (2) and NFC (1) wiring | 3 | 3.69 | 0.00 | 3.69 | PTRobotics | EUR 1.23 each |
@@ -81,7 +81,7 @@ Prices in EUR including VAT, checked between 28 and 30 December 2026 for deliver
 | [Resistor 4.7k, 1/4 W, 5%](https://www.ptrobotics.com/resistencias-5-250mw/670-resistencia-4k7-5-250mw.html) | Pull-ups for NFC SDA and SCL | 2 | 0.10 | 0.00 | 0.10 | PTRobotics | EUR 0.05 each |
 | [Shipping, PTRobotics](https://www.ptrobotics.com/content/6-Portes-de-envio-recolhas) | Shipping |  | 5.66 | 0.00 | 5.66 | PTRobotics | One shipment for all PTRobotics items. From EUR 4.60 + VAT |
 | [3D-printed case](https://printlegion.hackclub.com/) | Case | 1 |  |  |  | Printing Legion | Shipping cost to be confirmed; not in total |
-| **Total including shipping and customs** |  |  | **64.23** | **39.82** | **104.05** |  | **EUR incl. VAT for delivery to Portugal. AliExpress and JLCPCB converted from USD** |
+| **Total including shipping and customs** |  |  | **65.02** | **39.82** | **104.84** |  | **EUR incl. VAT for delivery to Portugal. AliExpress and JLCPCB converted from USD** |
 
 The 3D-printed case is not in the total because its shipping cost isn't confirmed.
 
