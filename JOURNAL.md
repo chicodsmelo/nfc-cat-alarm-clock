@@ -3,7 +3,7 @@ title: "NFC Wake Cube - Cat Shaped"
 github: "https://github.com/chicodsmelo/nfc-cat-alarm-clock"
 description: "An alarm clock but into an shape of an cat, trying to make it harder to snoze it. The clock uses NFC to detect when my phone is placed on top of it. Once detected, it sends a random maths problem or quiz to the phone. The alarm can only be stopped after completing the challenge correctly, after which I can either wake up or snooze for another 5 minutes. The clock is built around the Seeed XIAO ESP32-C3, with Wi-Fi used to communicate between the clock and the phone."
 created_at: "2026-12-28"
-total_time: "15h 24m"
+total_time: "17h 24m"
 ---
 
 # December 28, 2026: Started wiring the KiCad schematic
@@ -261,3 +261,5 @@ I also ran the interference check in Fusion to make sure the parts aren't clashi
 The rest is unchanged. PCB is designed, Gerbers are exported, firmware is written but never compiled or tested and nothing is printed or built at all.
 
 ![Interference check](images/journal/19-interference-check.png)
+
+**Total time spent: 2h**
