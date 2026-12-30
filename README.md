@@ -100,11 +100,11 @@ The 3D-printed case is not in the total because its shipping cost isn't confirme
 | File | Contents |
 |---|---|
 | [cubo-nfc.f3z](cad/cubo-nfc.f3z) | Fusion source file |
-| [cubo-nfc-assembly.step](cad/cubo-nfc-assembly.step) | Case with the PCB inside (resistors, pin headers and buzzer) |
+| [cubo-nfc-assembly.step](cad/cubo-nfc-assembly.step) | Case with the electronics inside: PCB, XIAO, four switches, display and NFC module |
 | [cubo-nfc-case.step](cad/cubo-nfc-case.step) | Case only |
 | [pcb-with-components.step](cad/pcb-with-components.step) | PCB only, exported from KiCad |
 
-The assembly does not yet include the XIAO, the switches, the display or the NFC module.
+The fit of the parts inside the case is not checked yet. The Fusion source file is from before the latest parts were added. Credits for downloaded models are in [cad/THIRD-PARTY.md](cad/THIRD-PARTY.md).
 
 ## Journal
 
