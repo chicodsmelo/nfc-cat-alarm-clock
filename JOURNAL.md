@@ -228,7 +228,7 @@ I used Claude to guide me in Fusion, to write the first version of the firmware,
 
 ## What I did
 
-I added the missing parts to the 3D model of the cube: the XIAO ESP32-C3, the four switches with their buttons, the screen and the NFC module. They are now in the same assembly as the case and the PCB, exported as a new STEP file.
+I added the missing parts to the 3D model of the cube: the XIAO ESP32-C3, the four switches, the screen and the NFC module. They are now in the same assembly as the case and the PCB, exported as a new STEP file.
 
 I also settled on the 1.9" 170x320 screen (the module is 62 x 29 mm) and updated the BOM, the README and the firmware for it. The total is now about €104.84 without the 3D printed case. I set the firmware time zone to the Azores.
 
@@ -242,7 +242,7 @@ I also settled on the 1.9" 170x320 screen (the module is 62 x 29 mm) and updated
 
 ## AI disclosure
 
-I used Claude to update the BOM, and firmware for the new screen
+I used Claude to update the BOM, and firmware for the new screen. Claude also guided me in Fusion.
 
 ![](images/journal/16-assembly-front.jpg)
 ![](images/journal/17-assembly-inside.jpg)
